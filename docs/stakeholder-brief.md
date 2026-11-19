@@ -1,0 +1,3 @@
+# Stakeholder Brief 
+
+Restaurants that staff by gut feel can waste labour cost on quiet days and lose guests and reviews on busy ones. I will use 16 months of daily visitor and reservation data from 829 Japanese restaurants, which has no staffing data, so staffing numbers will be clearly labelled, adjustable assumptions. I will build a forecast of daily guests per restaurant and turn it into a suggested staffing level for each day, so managers can plan rosters with evidence instead of gut feel.  
